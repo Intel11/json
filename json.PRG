@@ -102,7 +102,7 @@
 *     other JSON strings to cursor, use toCursor().
 *
 * [2] The JSON string must be an array of objects, ex:
-*     cJSON = '[{fname: "Victor", lname: "Espina", age: 44}, {fname: "Angel", lname: "Ferreira", age: 40}]'
+*     cJSON = '[{"fname": "Victor", "lname": "Espina", "age": 44}, {"fname": "Angel", "lname": "Ferreira", "age": 40}]'
 *     json.toCursor(cJSON, "qteam")
 *     SELECT qteam
 *     SCAN
